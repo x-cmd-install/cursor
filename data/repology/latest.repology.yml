@@ -1,13 +1,16 @@
-- repo: slackbuilds
-  srcname: development/cursor
-  visiblename: development/cursor
-  version: 3.22.7
+- repo: nix_unstable
+  srcname: code-cursor
+  visiblename: cursor
+  version: 3.27.22
   origversion: null
   status: outdated
+  summary: AI-powered code editor built on vscode
   maintainers:
-    - slackbuilds@dscp.org
-  categories:
-    - development
+    - aspauldingcode@gmail.com
+    - prc.zhao@outlook.com
+    - grubian2@gmail.com
+  licenses:
+    - Unfree
 - repo: aur
   srcname: cursor-appimage
   binname: cursor-appimage
@@ -24,9 +27,9 @@
   srcname: cursor-bin
   binname: cursor-bin
   visiblename: cursor-bin
-  version: 3.31.15
-  origversion: 3.31.15-1
-  status: newest
+  version: 3.32.24
+  origversion: 3.32.24-1
+  status: outdated
   summary: AI-first coding environment
   maintainers:
     - g.schulz@aur
@@ -55,13 +58,6 @@
     - fallback-mnt-exherbo@repology
   categories:
     - app-editors
-- repo: homebrew_casks
-  srcname: cursor
-  visiblename: Cursor
-  version: 3.31.15
-  origversion: null
-  status: newest
-  summary: Write, edit, and chat about your code with AI
 - repo: nix_stable_24_11
   srcname: code-cursor
   visiblename: cursor
@@ -150,19 +146,6 @@
   licenses:
     - Unfree
 - repo: nix_unstable
-  srcname: code-cursor
-  visiblename: cursor
-  version: 3.27.22
-  origversion: null
-  status: outdated
-  summary: AI-powered code editor built on vscode
-  maintainers:
-    - aspauldingcode@gmail.com
-    - prc.zhao@outlook.com
-    - grubian2@gmail.com
-  licenses:
-    - Unfree
-- repo: nix_unstable
   srcname: code-cursor-fhs
   visiblename: cursor
   version: 3.27.22
@@ -190,17 +173,27 @@
   subrepo: extras
   binname: cursor
   visiblename: cursor
-  version: 3.31.15
+  version: 3.32.25
   origversion: null
   status: newest
   licenses:
     - Proprietary
+- repo: slackbuilds
+  srcname: development/cursor
+  visiblename: development/cursor
+  version: 3.22.7
+  origversion: null
+  status: outdated
+  maintainers:
+    - slackbuilds@dscp.org
+  categories:
+    - development
 - repo: terra_rawhide
   srcname: cursor
   binname: cursor
   visiblename: cursor
-  version: 3.30.14
-  origversion: 3.30.14-1.fcrawhide
+  version: 3.32.4
+  origversion: 3.32.4-1.fcrawhide
   status: outdated
   summary: The AI Code Editor
   maintainers:
@@ -213,8 +206,8 @@
   srcname: cursor
   binname: cursor
   visiblename: cursor
-  version: 3.30.14
-  origversion: 3.30.14-1.fcrawhide
+  version: 3.32.4
+  origversion: 3.32.4-1.fcrawhide
   status: outdated
   summary: The AI Code Editor
   maintainers:
@@ -227,8 +220,8 @@
   srcname: cursor
   binname: cursor-bash-completion
   visiblename: cursor-bash-completion
-  version: 3.30.14
-  origversion: 3.30.14-1.fcrawhide
+  version: 3.32.4
+  origversion: 3.32.4-1.fcrawhide
   status: outdated
   summary: Bash completion for cursor
   maintainers:
@@ -241,8 +234,8 @@
   srcname: cursor
   binname: cursor-zsh-completion
   visiblename: cursor-zsh-completion
-  version: 3.30.14
-  origversion: 3.30.14-1.fcrawhide
+  version: 3.32.4
+  origversion: 3.32.4-1.fcrawhide
   status: outdated
   summary: Zsh completion for cursor
   maintainers:

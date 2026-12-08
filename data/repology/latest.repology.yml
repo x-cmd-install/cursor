@@ -1,16 +1,3 @@
-- repo: nix_stable_25_11
-  srcname: code-cursor
-  visiblename: cursor
-  version: 2.3.29
-  origversion: null
-  status: outdated
-  summary: AI-powered code editor built on vscode
-  maintainers:
-    - aspauldingcode@gmail.com
-    - prc.zhao@outlook.com
-    - grubian2@gmail.com
-  licenses:
-    - Unfree
 - repo: aur
   srcname: cursor-appimage
   binname: cursor-appimage
@@ -29,7 +16,7 @@
   visiblename: cursor-bin
   version: 3.32.25
   origversion: 3.32.25-1
-  status: newest
+  status: outdated
   summary: AI-first coding environment
   maintainers:
     - g.schulz@aur
@@ -40,12 +27,22 @@
 - repo: chromebrew
   srcname: cursor
   visiblename: cursor
-  version: 3.28.5
+  version: 3.32.10
   origversion: null
   status: outdated
   summary: The AI Code Editor
   licenses:
     - Cursor EULA
+- repo: slackbuilds
+  srcname: development/cursor
+  visiblename: development/cursor
+  version: 3.22.7
+  origversion: null
+  status: outdated
+  maintainers:
+    - slackbuilds@dscp.org
+  categories:
+    - development
 - repo: exherbo
   subrepo: tombriden
   srcname: app-editors/cursor-bin
@@ -91,6 +88,19 @@
   maintainers:
     - aspauldingcode@gmail.com
     - prc.zhao@outlook.com
+  licenses:
+    - Unfree
+- repo: nix_stable_25_11
+  srcname: code-cursor
+  visiblename: cursor
+  version: 2.3.29
+  origversion: null
+  status: outdated
+  summary: AI-powered code editor built on vscode
+  maintainers:
+    - aspauldingcode@gmail.com
+    - prc.zhao@outlook.com
+    - grubian2@gmail.com
   licenses:
     - Unfree
 - repo: nix_stable_25_11
@@ -199,21 +209,11 @@
   subrepo: extras
   binname: cursor
   visiblename: cursor
-  version: 3.32.25
+  version: 3.33.23
   origversion: null
   status: newest
   licenses:
     - Proprietary
-- repo: slackbuilds
-  srcname: development/cursor
-  visiblename: development/cursor
-  version: 3.22.7
-  origversion: null
-  status: outdated
-  maintainers:
-    - slackbuilds@dscp.org
-  categories:
-    - development
 - repo: terra_rawhide
   srcname: cursor
   binname: cursor

@@ -33,16 +33,6 @@
   summary: The AI Code Editor
   licenses:
     - Cursor EULA
-- repo: slackbuilds
-  srcname: development/cursor
-  visiblename: development/cursor
-  version: 3.22.7
-  origversion: null
-  status: outdated
-  maintainers:
-    - slackbuilds@dscp.org
-  categories:
-    - development
 - repo: exherbo
   subrepo: tombriden
   srcname: app-editors/cursor-bin
@@ -209,11 +199,21 @@
   subrepo: extras
   binname: cursor
   visiblename: cursor
-  version: 3.33.23
+  version: 3.33.38
   origversion: null
   status: newest
   licenses:
     - Proprietary
+- repo: slackbuilds
+  srcname: development/cursor
+  visiblename: development/cursor
+  version: 3.22.7
+  origversion: null
+  status: outdated
+  maintainers:
+    - slackbuilds@dscp.org
+  categories:
+    - development
 - repo: terra_rawhide
   srcname: cursor
   binname: cursor

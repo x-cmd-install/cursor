@@ -1,3 +1,26 @@
+- repo: nix_stable_24_11
+  srcname: code-cursor
+  visiblename: cursor
+  version: 0.42.4
+  origversion: null
+  status: outdated
+  summary: AI-powered code editor built on vscode
+  maintainers:
+    - seclark@nextquestion.net
+  licenses:
+    - Unfree
+- repo: nix_stable_25_05
+  srcname: code-cursor
+  visiblename: cursor
+  version: 1.2.2
+  origversion: null
+  status: outdated
+  summary: AI-powered code editor built on vscode
+  maintainers:
+    - aspauldingcode@gmail.com
+    - prc.zhao@outlook.com
+  licenses:
+    - Unfree
 - repo: aur
   srcname: cursor-appimage
   binname: cursor-appimage
@@ -14,9 +37,9 @@
   srcname: cursor-bin
   binname: cursor-bin
   visiblename: cursor-bin
-  version: 3.32.25
-  origversion: 3.32.25-1
-  status: outdated
+  version: 3.34.8
+  origversion: 3.34.8-1
+  status: newest
   summary: AI-first coding environment
   maintainers:
     - g.schulz@aur
@@ -45,29 +68,6 @@
     - fallback-mnt-exherbo@repology
   categories:
     - app-editors
-- repo: nix_stable_24_11
-  srcname: code-cursor
-  visiblename: cursor
-  version: 0.42.4
-  origversion: null
-  status: outdated
-  summary: AI-powered code editor built on vscode
-  maintainers:
-    - seclark@nextquestion.net
-  licenses:
-    - Unfree
-- repo: nix_stable_25_05
-  srcname: code-cursor
-  visiblename: cursor
-  version: 1.2.2
-  origversion: null
-  status: outdated
-  summary: AI-powered code editor built on vscode
-  maintainers:
-    - aspauldingcode@gmail.com
-    - prc.zhao@outlook.com
-  licenses:
-    - Unfree
 - repo: nix_stable_25_05
   srcname: code-cursor-fhs
   visiblename: cursor
@@ -199,7 +199,7 @@
   subrepo: extras
   binname: cursor
   visiblename: cursor
-  version: 3.33.38
+  version: 3.34.8
   origversion: null
   status: newest
   licenses:

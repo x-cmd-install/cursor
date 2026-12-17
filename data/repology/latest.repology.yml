@@ -199,9 +199,9 @@
   subrepo: extras
   binname: cursor
   visiblename: cursor
-  version: 3.34.23
+  version: 3.35.4
   origversion: null
-  status: outdated
+  status: newest
   licenses:
     - Proprietary
 - repo: slackbuilds

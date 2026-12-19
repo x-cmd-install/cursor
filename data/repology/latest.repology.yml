@@ -14,8 +14,8 @@
   srcname: cursor-bin
   binname: cursor-bin
   visiblename: cursor-bin
-  version: 3.35.4
-  origversion: 3.35.4-1
+  version: 3.35.11
+  origversion: 3.35.11-1
   status: newest
   summary: AI-first coding environment
   maintainers:
@@ -199,7 +199,7 @@
   subrepo: extras
   binname: cursor
   visiblename: cursor
-  version: 3.35.4
+  version: 3.35.11
   origversion: null
   status: newest
   licenses:

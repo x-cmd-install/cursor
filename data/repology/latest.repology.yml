@@ -27,7 +27,7 @@
 - repo: chromebrew
   srcname: cursor
   visiblename: cursor
-  version: 3.32.10
+  version: 3.35.4
   origversion: null
   status: outdated
   summary: The AI Code Editor

@@ -14,8 +14,8 @@
   srcname: cursor-bin
   binname: cursor-bin
   visiblename: cursor-bin
-  version: 3.35.11
-  origversion: 3.35.11-1
+  version: 3.36.4
+  origversion: 3.36.4-1
   status: newest
   summary: AI-first coding environment
   maintainers:
@@ -199,7 +199,7 @@
   subrepo: extras
   binname: cursor
   visiblename: cursor
-  version: 3.35.11
+  version: 3.36.4
   origversion: null
   status: newest
   licenses:
@@ -270,3 +270,29 @@
     - Proprietary AND Apache-2.0 AND LGPL-3.0-or-later AND MIT AND (MIT AND (BSD-3-Clause AND LGPL-2.1-or-later AND Apache-2.0 AND IJG AND MIT AND GPL-2.0-or-later AND ISC AND OpenSSL AND (MPL-1.1 OR GPL-2.0-only OR LGPL-2.0-only)))
   categories:
     - Unspecified
+- repo: vaur
+  srcname: cursor-appimage
+  binname: cursor-appimage
+  visiblename: cursor-appimage
+  version: 3.30.8
+  origversion: 3.30.8-1
+  status: outdated
+  summary: Cursor AI code editor (AppImage, extracted)
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - custom
+- repo: vaur
+  srcname: cursor-bin
+  binname: cursor-bin
+  visiblename: cursor-bin
+  version: 3.35.11
+  origversion: 3.35.11-1
+  status: outdated
+  summary: AI-first coding environment
+  maintainers:
+    - g.schulz@aur
+    - piperdaniel1@aur
+    - oech3@aur
+  licenses:
+    - LicenseRef-Cursor_EULA
